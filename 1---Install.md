@@ -13,16 +13,18 @@ Step 1 - This requires a web server, I will not be covering how to install apach
 
 ## Example apache2 config
 
- ```   <VirtualHost *:80>      
-       ServerAdmin admin@mambaonline.org      
-       ServerName discord.mambaonline.org     
-       DocumentRoot /var/www/discord/EVE-Discord-Auth/public    
-       ErrorLog ${APACHE_LOG_DIR}/error.log     
-       CustomLog ${APACHE_LOG_DIR}/access.log combined      
-         <Directory /var/www/discord/EVE-Discord-Auth/public>     
-                 Options Indexes FollowSymLinks MultiViews     
-                 AllowOverride All    
-                 Order allow,deny    
-                 allow from all     
-	 </Directory>    
-    </VirtualHost> ```  
+ ```      
+<VirtualHost *:80>
+   ServerAdmin admin@shibdib.info
+   ServerName keepstar.shibdib.info
+   DocumentRoot /var/www/keepstar/public
+   ErrorLog ${APACHE_LOG_DIR}/error.log
+   CustomLog ${APACHE_LOG_DIR}/access.log combined
+     <Directory /var/www/keepstar/public>
+             Options Indexes FollowSymLinks MultiViews
+             AllowOverride All
+             Order allow,deny
+             allow from all
+ </Directory> 
+</VirtualHost>
+ ```  
