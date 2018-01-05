@@ -4,6 +4,8 @@ You must have an application registered on the EVE developer site. https://devel
 
 You must have a bot registered on the Discord developer site (Can be a Firetail install if you're using that). https://discordapp.com/developers/applications/me
 
+![](https://i.imgur.com/WAPmjfo.png)
+
 **Your Callback/Redirect URL will be whatever your domain is followed by /auth/**
 
 **This requires a web server, I will not be covering how to install apache and/or php. Google how to install a LAMP stack and it will get you everything you need to get started. There's an example apache conf at the end of this page. Setting up your domain is also something not covered here that is readily accessible via google**
