@@ -8,6 +8,8 @@ You must have a bot registered on the Discord developer site (Can be a Firetail 
 
 **Your Callback/Redirect URL will be whatever your domain is followed by /auth/**
 
+Use the following to invite the bot account to your server https://discordapp.com/oauth2/authorize?client_id=**CLIENT_ID**&scope=bot&permissions=0
+
 **This requires a web server, I will not be covering how to install apache and/or php. Google how to install a LAMP stack and it will get you everything you need to get started. There's an example apache conf at the end of this page. Setting up your domain is also something not covered here that is readily accessible via google**
 
 Actual Installation
