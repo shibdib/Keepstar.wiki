@@ -28,7 +28,9 @@ Step 5 - `sudo chown -R www-data:www-data /var/www/Keepstar` or whatever directo
 
 Step 6 - Setup a cron job. `crontab -u www-data -e` (Or whatever user you chown'd with) and put `0 */2 * * * php /var/www/Keepstar/cron.php` (edit the director if necessary) and it will run the cron every 2 hours.
 
-Step 7 - Send your users to the webpage and let them Auth
+Step 7 - Visit your admin page to perform one time setup of the bot account (http://yourUrl.com/admin/)
+
+Step 8 - Send your users to the webpage and let them Auth
 
 
 _Example apache2 config_
