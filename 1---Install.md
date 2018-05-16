@@ -30,7 +30,9 @@ Step 6 - Setup a cron job. `crontab -u www-data -e` (Or whatever user you chown'
 
 Step 7 - Visit your admin page to perform one time setup of the bot account (http://yourUrl.com/admin/)
 
-Step 8 - Send your users to the webpage and let them Auth
+Step 8 - Ensure the bot has roles on your server and is at the top of the role hierarchy (bot needs manage roles, create instant invites, send messages. Easiest to just give it admin if you're lazy)
+
+Step 9 - Send your users to the webpage and let them Auth
 
 
 _Example apache2 config_
